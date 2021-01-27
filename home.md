@@ -12,7 +12,7 @@
 |武市 朋也||
 |辻本 達哉||
 |戸田 陽大||
-|中野 友貴||
+|中野 友貴|[提出先](https://github.com/yuki-nakano/sokoban)|
 |三好 匠人|[倉庫番リポジトリ](https://github.com/Takuto-Miyoshi/Soukoban)|
 |山西 開||
 |山本 飛翔||
