@@ -11,7 +11,7 @@
 |詫間 翔介||
 |武市 朋也||
 |辻本 達哉||
-|戸田 陽大||
+|戸田 陽大|[倉庫番リポジトリ](https://github.com/yodai-toda/Soukoban)|
 |中野 友貴|[提出先](https://github.com/yuki-nakano/sokoban)|
 |三好 匠人|[倉庫番リポジトリ](https://github.com/Takuto-Miyoshi/Soukoban)|
 |山西 開||
