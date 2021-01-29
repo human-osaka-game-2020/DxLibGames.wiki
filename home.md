@@ -10,7 +10,7 @@
 |サンカメカ ソーラウィット||
 |詫間 翔介||
 |武市 朋也||
-|辻本 達哉||
+|辻本 達哉|[提出先リポジトリ](https://github.com/tatsuya-tsujimoto/Soukoban)|
 |戸田 陽大|[倉庫番リポジトリ](https://github.com/yodai-toda/Soukoban)|
 |中野 友貴|[提出先](https://github.com/yuki-nakano/sokoban)|
 |三好 匠人|[倉庫番リポジトリ](https://github.com/Takuto-Miyoshi/Soukoban)|
