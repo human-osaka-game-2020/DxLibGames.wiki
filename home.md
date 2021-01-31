@@ -6,7 +6,7 @@
 |長舩 隼大|
 |小野 暉留|[提出先リポジトリ](https://github.com/ono-hikaru81/Sokoban)|
 |北川 蒼真|[提出用リポジトリ](https://github.com/kitagawa-souma/soukoban.git)|
-|齋藤 寛明||
+|齋藤 寛明|[提出用リポジトリ](https://github.com/hiroaki-saitou-0410/soukoban.git)|
 |サンカメカ ソーラウィット||
 |詫間 翔介||
 |武市 朋也||
